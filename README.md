@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MADM — Coleta de Documentos e Mídias
 
 Sistema de coleta de documentos, comprovantes, áudio e vídeo via link único, acionado por automação (Make/Integromat) a partir do CRM.
@@ -187,3 +188,6 @@ apps/
 - Tokens de coleta são gerados com `crypto.randomBytes(32)` e armazenados apenas como hash SHA-256 no banco.
 - Uploads são validados por magic bytes (não apenas extensão/Content-Type).
 - O disco persistente do Render guarda os arquivos entre deploys, mas para volumes grandes de uso considere migrar `StorageService` para S3/Cloudinary com URLs assinadas — a interface já foi feita pensando nessa troca.
+=======
+# Forms-MADM_coleta
+>>>>>>> 2909fa36ff85075ac656ec8745708fd752d56755
